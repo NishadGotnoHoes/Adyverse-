@@ -1,0 +1,55 @@
+[2m10:05:23 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:08:21 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:34:29 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:35:17 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:35:34 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:35:44 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReact does not recognize the `defaultMuted` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `defaultmuted` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+[2m11:35:45 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:33:54
+    31 |          const updateDotTravel = () => {
+    32 |              const logo = logoRef.current;
+    33 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    34 |              const width = logo.getBoundingClientRect().width;
+    35 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+

@@ -1,0 +1,261 @@
+[2m10:25:33 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:26:40 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:29:11 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:29:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:29:34 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:30:35 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:31:52 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:32:00 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:32:26 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:34:02 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:34:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:35:58 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:37:10 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:38:05 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:38:42 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:38:57 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:39:00 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:39:43 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:40:25 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:41:53 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:48:40 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m10:49:56 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:01:41 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:05:08 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:26:51 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:27:13 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:19:54
+    17 |          const updateDotTravel = () => {
+    18 |              const logo = logoRef.current;
+    19 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    20 |              const width = logo.getBoundingClientRect().width;
+    21 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:34:03 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:20:54
+    18 |          const updateDotTravel = () => {
+    19 |              const logo = logoRef.current;
+    20 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    21 |              const width = logo.getBoundingClientRect().width;
+    22 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:34:26 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:20:54
+    18 |          const updateDotTravel = () => {
+    19 |              const logo = logoRef.current;
+    20 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    21 |              const width = logo.getBoundingClientRect().width;
+    22 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
+[2m11:36:01 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Window.getComputedStyle: Argument 1 is not an object.
+[39m > updateDotTravel src/components/Header.jsx:20:54
+    18 |          const updateDotTravel = () => {
+    19 |              const logo = logoRef.current;
+    20 |              const fontSize = Number.parseFloat(window.getComputedStyle(logo).fontSize);
+       |                                                        ^
+    21 |              const width = logo.getBoundingClientRect().width;
+    22 |              setDotTravel(Math.max(0, width - fontSize * 0.52));
+
